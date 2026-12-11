@@ -90,5 +90,3 @@ cargo-audit:
   script:
     - apk add cargo-audit
     - cargo-audit audit --deny warnings
-  rules:
-    - if: $CI_PIPELINE_SOURCE == "schedule"
