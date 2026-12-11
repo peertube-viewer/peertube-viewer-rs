@@ -648,7 +648,7 @@ dependencies = [
 
 [[package]]
 name = "peertube-viewer-rs"
-version = "1.8.14"
+version = "1.8.15"
 dependencies = [
  "clap",
  "clap_complete",
